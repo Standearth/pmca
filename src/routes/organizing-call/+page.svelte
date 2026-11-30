@@ -5,8 +5,8 @@
 	import EmbeddedForm from "$components/EmbeddedForm.svelte";
 	import call from "$data/organizingCall.js";
 
-	const title = `Every Package Counts: ${call.shortDate} on Zoom | Prime Members for a Cleaner Amazon`;
-	const description = `An online gathering of Amazon customers this holiday season. ${call.dateLabel}${call.time ? `, ${call.time}` : ''}, on Zoom.`;
+	const title = `Organizing call, ${call.shortDate} on Zoom: Let's Put Prime Members' Power to Work | Prime Members for a Cleaner Amazon`;
+	const description = `An organizing call for Amazon customers this holiday season. ${call.dateLabel}${call.time ? `, ${call.time}` : ''}, on Zoom.`;
 </script>
 
 <Meta {title} {description} canonical="https://primemembers.earth/organizing-call/" noindex={!call.live} />
@@ -20,8 +20,8 @@
 	<div class="layout">
 		<header class="intro">
 			<p class="eyebrow">Online organizing call</p>
-			<h1>Every Package Counts</h1>
-			<p class="subtitle">An online gathering of Amazon customers this holiday season</p>
+			<h1>Prime Members Helped Build Amazon. Let's Put That Power to Work.</h1>
+			<p class="subtitle">An organizing call for Amazon customers this holiday season</p>
 			<p class="when">
 				<span class="when-date">{call.dateLabel}</span>
 				<span class="when-time">{call.time}{call.time ? ' · ' : ''}on Zoom</span>
@@ -39,28 +39,31 @@
 		<div class="story">
 			<section class="block">
 				<h2>Why join</h2>
-				<p>A lot of us rely on Amazon and have mixed feelings about what that convenience costs. Last year, Amazon's climate pollution jumped 16%. And it's backing a huge new gas plant in Texas to power a data center.</p>
-				<p>Amazon has the money and technology to choose cleaner options. What will move it is us, its customers. When we organize and speak up together, we put at risk what Amazon protects most: our loyalty.</p>
-				<p>The holiday shopping season is Amazon's busiest time of year, when our voices carry furthest. That's why we're meeting now.</p>
+				<p>Many of us rely on Amazon and have mixed feelings about what that convenience costs. The workers who pack and deliver our orders have spoken out about unsafe conditions. Last year, Amazon's climate pollution jumped 16%. And it's backing a huge new gas plant in Texas to power a data center.</p>
+				<p>Amazon has the resources to choose better options. What will move it is us, its customers. When we organize and speak up together, we put at risk what Amazon protects most: our loyalty.</p>
+				<p>The holiday shopping season is Amazon's busiest time of year, when our voices matter most.</p>
 			</section>
 
 			<section class="block">
 				<h2>What we'll do together</h2>
 				<ol class="agenda">
 					<li>
-						<h3><span class="agenda-number">1</span>Hear from members</h3>
-						<p>PMCA members will share why they got involved and what happened when we took our concerns directly to Amazon.</p>
+						<h3><span class="agenda-number">1</span>Hear from fellow members</h3>
+						<p>Members will share why they got involved and what happened when they raised their concerns with Amazon.</p>
 					</li>
 					<li>
-						<h3><span class="agenda-number">2</span>Start our Delivery Diary together</h3>
+						<h3><span class="agenda-number">2</span>Take on Amazon's data centers</h3>
+						<p>Amazon is choosing to power its growing fleet of data centers with <a href="{base}/texas-gas-plant/">new gas</a>. We'll talk about what's at stake and how customers can push for clean energy.</p>
+					</li>
+					<li>
+						<h3><span class="agenda-number">3</span>Start our Delivery Diary together</h3>
 						<p>We'll kick off the <a href="{base}/diary/">Delivery Diary</a> holiday push, with everyone logging a first entry live. Together we'll build the record Amazon won't publish: how our packages actually arrive.</p>
 					</li>
 					<li>
-						<h3><span class="agenda-number">3</span>Choose your next step</h3>
-						<p>We'll share what comes next and the ways you can step up, from signing our <a href="{base}/texas-gas-plant/">Texas gas plant petition</a> to joining PMCA's leadership team.</p>
+						<h3><span class="agenda-number">4</span>Plan what comes next</h3>
+						<p>We'll share the ways you can step up this holiday season and beyond.</p>
 					</li>
 				</ol>
-				<p class="takeaway">You'll leave with one concrete thing to do this holiday season.</p>
 			</section>
 
 			<section class="block">
@@ -230,12 +233,6 @@
 	.block a:not(.btn) {
 		color: #ff9f2e;
 		font-weight: bold;
-	}
-
-	.block .takeaway {
-		margin-top: 1.75rem;
-		font-weight: bold;
-		opacity: 1;
 	}
 
 	.block .hosts {

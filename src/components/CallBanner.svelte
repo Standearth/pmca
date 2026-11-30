@@ -34,8 +34,8 @@
 	<aside class="call-banner" aria-label="Organizing call">
 		<button type="button" class="close" aria-label="Hide this" onclick={dismiss}>&times;</button>
 		<p class="eyebrow">Live on Zoom · {call.shortDate}</p>
-		<p class="headline">Every Package Counts</p>
-		<p class="sub">An online gathering of Amazon customers this holiday season. {call.dateLabel}{call.time ? `, ${call.time}` : ''}.</p>
+		<p class="headline">Prime Members Helped Build Amazon. Let's Put That Power to Work.</p>
+		<p class="sub">An organizing call for Amazon customers this holiday season. {call.dateLabel}{call.time ? `, ${call.time}` : ''}.</p>
 		<a class="cta" href="{base}/organizing-call/">Save my spot</a>
 	</aside>
 {/if}
