@@ -5,6 +5,6 @@ let component_cache;
 export const component = async () => component_cache ??= (await import('../entries/pages/updates/_slug_/_page.svelte.js')).default;
 export { universal };
 export const universal_id = "src/routes/updates/[slug]/+page.js";
-export const imports = ["_app/immutable/nodes/16.mgnookWa.js","_app/immutable/chunks/D0iwhpLH.js","_app/immutable/chunks/CksoBI8i.js","_app/immutable/chunks/Dp1pzeXC.js","_app/immutable/chunks/CZb1xBms.js","_app/immutable/chunks/Bzrol8zx.js","_app/immutable/chunks/M3pZNCSF.js","_app/immutable/chunks/CdByh09v.js","_app/immutable/chunks/Cfykg0jS.js","_app/immutable/chunks/DcX6B_Se.js","_app/immutable/chunks/BUnF-7WR.js"];
+export const imports = ["_app/immutable/nodes/16.DYRWspNC.js","_app/immutable/chunks/D0iwhpLH.js","_app/immutable/chunks/CksoBI8i.js","_app/immutable/chunks/Dp1pzeXC.js","_app/immutable/chunks/CZb1xBms.js","_app/immutable/chunks/Bzrol8zx.js","_app/immutable/chunks/DYRRzEme.js","_app/immutable/chunks/CdByh09v.js","_app/immutable/chunks/Cfykg0jS.js","_app/immutable/chunks/CG9Vxmbf.js","_app/immutable/chunks/BUnF-7WR.js"];
 export const stylesheets = ["_app/immutable/assets/PopupModal.DNBk0uEp.css","_app/immutable/assets/Footer.Bv0KJ-vl.css","_app/immutable/assets/16.VxisPN7w.css"];
 export const fonts = [];

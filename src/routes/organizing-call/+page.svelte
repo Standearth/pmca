@@ -39,7 +39,7 @@
 		<div class="story">
 			<section class="block">
 				<h2>Why join</h2>
-				<p>Many of us rely on Amazon and have mixed feelings about what that convenience costs. The workers who pack and deliver our orders have spoken out about unsafe conditions. Last year, Amazon's climate pollution jumped 16%. And it's backing a huge new gas plant in Texas to power a data center.</p>
+				<p>Many of us who rely on Amazon have mixed feelings about the cost of its convenience. Most of Amazon's delivery vans still run on fossil fuels that pollute our air, even when electric vans are within reach. Workers who pack and deliver our orders have protested unsafe conditions. Amazon's AI data centers are powered with fossil fuels. Last year, Amazon's reliance on fossil fuel increased its climate pollution 16%.</p>
 				<p>Amazon has the resources to choose better options. What will move it is us, its customers. When we organize and speak up together, we put at risk what Amazon protects most: our loyalty.</p>
 				<p>The holiday shopping season is Amazon's busiest time of year, when our voices matter most.</p>
 			</section>
@@ -53,11 +53,11 @@
 					</li>
 					<li>
 						<h3><span class="agenda-number">2</span>Take on Amazon's data centers</h3>
-						<p>Amazon is choosing to power its growing fleet of data centers with <a href="{base}/texas-gas-plant/">new gas</a>. We'll talk about what's at stake and how customers can push for clean energy.</p>
+						<p>Amazon is choosing to power its AI data centers with <a href="{base}/texas-gas-plant/">fossil fuels</a>. We'll talk about what's at stake and how customers can push for clean energy.</p>
 					</li>
 					<li>
-						<h3><span class="agenda-number">3</span>Start our Delivery Diary together</h3>
-						<p>We'll kick off the <a href="{base}/diary/">Delivery Diary</a> holiday push, with everyone logging a first entry live. Together we'll build the record Amazon won't publish: how our packages actually arrive.</p>
+						<h3><span class="agenda-number">3</span>Introduce the Delivery Diary</h3>
+						<p>We'll introduce a new tool that Amazon shoppers can use to build a data-driven case against Amazon: the <a href="{base}/diary/">Delivery Diary</a>.</p>
 					</li>
 					<li>
 						<h3><span class="agenda-number">4</span>Plan what comes next</h3>
