@@ -1,0 +1,1 @@
+import"./Bzak7iHL.js";import{f as s,e as r,i,k as o,r as p}from"./BlCR15Mu.js";import{s as m}from"./DckeXcAW.js";import{b as f}from"./CTYOLUsO.js";var l=s('<div class="tape-section svelte-ex5d9t"><img alt="Tape" class="tape-image svelte-ex5d9t"/></div>');function g(a){var t=l(),e=o(t);p(t),r(()=>m(e,"src",`${f??""}/tape.png`)),i(a,t)}export{g as T};

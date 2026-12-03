@@ -97,7 +97,7 @@ const copy = {
 function version() {
   console.log("--- --- --- --- --- ---");
   console.log(`svelte-starter: ${"6.15.0"}`);
-  console.log(`build: ${"2026-12-03-09:12"}`);
+  console.log(`build: ${"2026-12-03-09:52"}`);
   console.log("--- --- --- --- --- ---");
 }
 function _page($$renderer, $$props) {

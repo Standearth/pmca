@@ -1,4 +1,4 @@
-import { a8 as attr_style, a5 as ensure_array_like, a2 as escape_html, a6 as attr_class, $ as attr, a0 as stringify } from "./index.js";
+import { a9 as attr_style, a5 as ensure_array_like, a2 as escape_html, a6 as attr_class, $ as attr, a0 as stringify } from "./index.js";
 import { b as base } from "./server.js";
 import "@sveltejs/kit/internal/server";
 function StoriesCarousel($$renderer, $$props) {

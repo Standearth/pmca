@@ -17,7 +17,8 @@ export const nodes = [
 	() => import('./nodes/13'),
 	() => import('./nodes/14'),
 	() => import('./nodes/15'),
-	() => import('./nodes/16')
+	() => import('./nodes/16'),
+	() => import('./nodes/17')
 ];
 
 export const server_loads = [];
@@ -32,12 +33,13 @@ export const dictionary = {
 		"/in": [8],
 		"/join": [9],
 		"/learn-more": [10],
+		"/organizing-call-zoom": [12],
 		"/organizing-call": [11],
-		"/stories": [12],
-		"/texas-gas-plant": [13],
-		"/uk": [14],
-		"/updates": [15],
-		"/updates/[slug]": [16]
+		"/stories": [13],
+		"/texas-gas-plant": [14],
+		"/uk": [15],
+		"/updates": [16],
+		"/updates/[slug]": [17]
 	};
 
 export const hooks = {

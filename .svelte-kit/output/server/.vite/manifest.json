@@ -402,6 +402,18 @@
       "_app/immutable/assets/_page.nNcI765t.css"
     ]
   },
+  "src/routes/organizing-call-zoom/+page.svelte": {
+    "file": "entries/pages/organizing-call-zoom/_page.svelte.js",
+    "name": "entries/pages/organizing-call-zoom/_page.svelte",
+    "src": "src/routes/organizing-call-zoom/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index.js"
+    ],
+    "css": [
+      "_app/immutable/assets/_page.Dqt7Lmye.css"
+    ]
+  },
   "src/routes/organizing-call/+page.svelte": {
     "file": "entries/pages/organizing-call/_page.svelte.js",
     "name": "entries/pages/organizing-call/_page.svelte",

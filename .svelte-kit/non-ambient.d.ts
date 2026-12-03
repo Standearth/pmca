@@ -27,7 +27,7 @@ export {};
 
 declare module "$app/types" {
 	export interface AppTypes {
-		RouteId(): "/" | "/cancel-prime" | "/ca" | "/diary" | "/eu" | "/get-started" | "/in" | "/join" | "/learn-more" | "/organizing-call" | "/stories" | "/texas-gas-plant" | "/uk" | "/updates" | "/updates/[slug]";
+		RouteId(): "/" | "/cancel-prime" | "/ca" | "/diary" | "/eu" | "/get-started" | "/in" | "/join" | "/learn-more" | "/organizing-call-zoom" | "/organizing-call" | "/stories" | "/texas-gas-plant" | "/uk" | "/updates" | "/updates/[slug]";
 		RouteParams(): {
 			"/updates/[slug]": { slug: string }
 		};
@@ -41,6 +41,7 @@ declare module "$app/types" {
 			"/in": Record<string, never>;
 			"/join": Record<string, never>;
 			"/learn-more": Record<string, never>;
+			"/organizing-call-zoom": Record<string, never>;
 			"/organizing-call": Record<string, never>;
 			"/stories": Record<string, never>;
 			"/texas-gas-plant": Record<string, never>;
@@ -48,7 +49,7 @@ declare module "$app/types" {
 			"/updates": { slug?: string };
 			"/updates/[slug]": { slug: string }
 		};
-		Pathname(): "/" | "/cancel-prime" | "/cancel-prime/" | "/ca" | "/ca/" | "/diary" | "/diary/" | "/eu" | "/eu/" | "/get-started" | "/get-started/" | "/in" | "/in/" | "/join" | "/join/" | "/learn-more" | "/learn-more/" | "/organizing-call" | "/organizing-call/" | "/stories" | "/stories/" | "/texas-gas-plant" | "/texas-gas-plant/" | "/uk" | "/uk/" | "/updates" | "/updates/" | `/updates/${string}` & {} | `/updates/${string}/` & {};
+		Pathname(): "/" | "/cancel-prime" | "/cancel-prime/" | "/ca" | "/ca/" | "/diary" | "/diary/" | "/eu" | "/eu/" | "/get-started" | "/get-started/" | "/in" | "/in/" | "/join" | "/join/" | "/learn-more" | "/learn-more/" | "/organizing-call-zoom" | "/organizing-call-zoom/" | "/organizing-call" | "/organizing-call/" | "/stories" | "/stories/" | "/texas-gas-plant" | "/texas-gas-plant/" | "/uk" | "/uk/" | "/updates" | "/updates/" | `/updates/${string}` & {} | `/updates/${string}/` & {};
 		ResolvedPathname(): `${"" | `/${string}`}${ReturnType<AppTypes['Pathname']>}`;
 		Asset(): "/.DS_Store" | "/.htaccess" | "/Bluesky_Logo_White.svg" | "/CNAME" | "/Prime Member Testimonials - TO BE PUBLISHED.csv" | "/bg2.png" | "/bg_video.mp4" | "/bg_video_uk.mp4" | "/favicon.ico" | "/favicon.svg" | "/fonts/AmsiPro-Ultra.woff" | "/fonts/AmsiPro-Ultra.woff2" | "/fonts/Carlito/Carlito-Bold.ttf" | "/fonts/Carlito/Carlito-BoldItalic.ttf" | "/fonts/Carlito/Carlito-Italic.ttf" | "/fonts/Carlito/Carlito-Regular.ttf" | "/fonts/Carlito/OFL.txt" | "/gtag-testing-guide.md" | "/hero-bg.webp" | "/hero-india.webp" | "/hero-uk.webp" | "/logo_black.png" | "/logo_black.svg" | "/logo_white.png" | "/logo_white.svg" | "/manifest.json" | "/marker.svg" | "/mockup.jpg" | "/pmca_og.jpg" | "/robots.txt" | "/sitemap.xml" | "/stand_white.png" | "/tape.png" | string & {};
 	}

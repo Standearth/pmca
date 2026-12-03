@@ -28,6 +28,9 @@
 	"/learn-more": [
 		"src/routes/+layout.js"
 	],
+	"/organizing-call-zoom": [
+		"src/routes/+layout.js"
+	],
 	"/organizing-call": [
 		"src/routes/+layout.js"
 	],
